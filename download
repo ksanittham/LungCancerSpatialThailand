@@ -1,0 +1,10 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.httr-oauth
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

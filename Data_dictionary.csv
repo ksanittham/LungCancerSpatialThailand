@@ -1,0 +1,10 @@
+﻿Variable,Description,Unit,Type,Reference_period
+Code,Province identification code,Identifier,Character,Not applicable
+Province,Province name,Name,Character,Not applicable
+Y,Observed lung cancer deaths,Deaths,Integer,2021
+E,"Expected deaths, age-sex standardised",Deaths,Numeric,2021
+SMR,Observed divided by expected deaths,Ratio,Numeric,2021
+Alcohol,Alcohol consumption proportion,Percent,Numeric,2017
+Smoke,Smoking prevalence,Percent,Numeric,2017
+Poverty,Expenditure-based poverty proportion,Percent,Numeric,2021
+PM25,Long-term mean PM2.5 concentration,Micrograms per cubic metre,Numeric,2012–2021
