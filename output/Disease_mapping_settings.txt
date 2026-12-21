@@ -1,0 +1,61 @@
+$Number_of_provinces
+[1] 77
+
+$Number_of_maps
+[1] 10
+
+$Map_width
+[1] 450
+
+$Map_height
+[1] 800
+
+$Map_bbox
+      xmin       ymin       xmax       ymax 
+ 97.343358   5.613038 105.636964  20.465074 
+
+$Coordinate_reference_system
+[1] 4326
+
+$Risk_domain
+[1] 0.50 1.75
+
+$Risk_anchors
+[1] 0.500 0.750 1.000 1.375 1.750
+
+$Risk_colours
+[1] "#4292C6" "#BDD7E7" "#F7F7F7" "#FC9272" "#DE2D26"
+
+$RR_legend_breaks
+[1] 0.50 0.75 1.00 1.25 1.50 1.75
+
+$EP_legend_breaks
+[1] 0.00 0.25 0.50 0.75 1.00
+
+$Lower_EP_threshold
+[1] 0.05
+
+$Upper_EP_threshold
+[1] 0.95
+
+$Risk_class_levels
+[1] "Low risk"  "Uncertain" "High risk"
+
+$Risk_class_colours
+[1] "#4292C6" "#BDBDBD" "#DE2D26"
+
+$PNG_zoom
+[1] 4
+
+$Screenshot_delay
+[1] 8
+
+$Leaflet_version
+[1] "2.2.3"
+
+$sf_version
+[1] "1.0.24"
+
+$webshot2_version
+[1] "0.1.2"
+

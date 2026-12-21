@@ -1,0 +1,60 @@
+$formula
+
+
+$formula.omega
+NULL
+
+$family
+
+
+$data
+NULL
+
+$trials
+NULL
+
+$W
+
+
+$burnin
+
+
+$n.sample
+
+
+$thin
+[1] 1
+
+$n.chains
+[1] 1
+
+$n.cores
+[1] 1
+
+$prior.mean.beta
+NULL
+
+$prior.var.beta
+NULL
+
+$prior.nu2
+NULL
+
+$prior.tau2
+NULL
+
+$prior.mean.delta
+NULL
+
+$prior.var.delta
+NULL
+
+$rho
+NULL
+
+$MALA
+[1] TRUE
+
+$verbose
+[1] TRUE
+

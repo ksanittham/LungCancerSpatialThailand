@@ -1,0 +1,11 @@
+"Map","HTML_file","HTML_exists","HTML_size_KB","PNG_file","PNG_exists","PNG_size_KB"
+"Figure1_A_Observed_deaths","figures/maps/html/Figure1_A_Observed_deaths.html",TRUE,51664.96,"figures/maps/png/Figure1_A_Observed_deaths.png",TRUE,3145.58
+"Figure1_B_Expected_deaths","figures/maps/html/Figure1_B_Expected_deaths.html",TRUE,51664.96,"figures/maps/png/Figure1_B_Expected_deaths.png",TRUE,3145.16
+"Figure1_C_Alcohol","figures/maps/html/Figure1_C_Alcohol.html",TRUE,51664.97,"figures/maps/png/Figure1_C_Alcohol.png",TRUE,3190.16
+"Figure1_D_Smoking","figures/maps/html/Figure1_D_Smoking.html",TRUE,51665.06,"figures/maps/png/Figure1_D_Smoking.png",TRUE,3170.72
+"Figure1_E_Poverty","figures/maps/html/Figure1_E_Poverty.html",TRUE,51664.99,"figures/maps/png/Figure1_E_Poverty.png",TRUE,3162.78
+"Figure1_F_PM25","figures/maps/html/Figure1_F_PM25.html",TRUE,51664.95,"figures/maps/png/Figure1_F_PM25.png",TRUE,3176.42
+"Figure3_A_SMR","figures/maps/html/Figure3_A_SMR.html",TRUE,51686.88,"figures/maps/png/Figure3_A_SMR.png",TRUE,3146.57
+"Figure3_B_Relative_risk","figures/maps/html/Figure3_B_Relative_risk.html",TRUE,51686.81,"figures/maps/png/Figure3_B_Relative_risk.png",TRUE,3141.94
+"Figure3_C_Exceedance","figures/maps/html/Figure3_C_Exceedance.html",TRUE,51686.8,"figures/maps/png/Figure3_C_Exceedance.png",TRUE,3167.76
+"Figure3_D_Risk_classification","figures/maps/html/Figure3_D_Risk_classification.html",TRUE,51686.6,"figures/maps/png/Figure3_D_Risk_classification.png",TRUE,3173.12

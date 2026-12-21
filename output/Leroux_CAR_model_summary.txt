@@ -1,0 +1,32 @@
+
+#################
+#### Model fitted
+#################
+Likelihood model - Poisson (log link function) 
+Random effects model - Leroux CAR
+Regression equation - Y ~ Alcohol + Smoke + Poverty + PM25 + offset(log(E))
+
+
+#################
+#### MCMC details
+#################
+Total number of post burnin and thinned MCMC samples generated - 10000
+Number of MCMC chains used - 1
+Length of the burnin period used for each chain - 1e+05
+Amount of thinning used - 20
+
+############
+#### Results
+############
+Posterior quantities and DIC
+
+               Mean    2.5%   97.5% n.effective Geweke.diag
+(Intercept) -0.4846 -0.9226 -0.0381      1890.8         1.4
+Alcohol      0.0043 -0.0008  0.0095      2688.9        -0.6
+Smoke        0.0085 -0.0043  0.0216      3119.2        -0.8
+Poverty     -0.0039 -0.0090  0.0012      5657.7         1.6
+PM25         0.0103 -0.0057  0.0255      1368.4        -1.0
+tau2         0.0358  0.0204  0.0576      7882.2         1.6
+rho          0.7667  0.4089  0.9780      4385.5         0.7
+
+DIC =  653.2211       p.d =  47.41933       LMPL =  -338.38 

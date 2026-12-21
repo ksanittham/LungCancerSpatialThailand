@@ -1,0 +1,33 @@
+$Formula
+Y ~ Alcohol + Smoke + Poverty + PM25 + offset(log(E))
+
+$Family
+[1] "poisson"
+
+$Link
+[1] "log"
+
+$Prior_tau2
+[1] 1.00 0.01
+
+$Burnin
+[1] 1e+05
+
+$N_sample
+[1] 3e+05
+
+$Thin
+[1] 20
+
+$N_retained
+[1] 10000
+
+$Seed
+[1] 1
+
+$CARBayes_version
+[1] "6.1.1"
+
+$Elapsed_minutes
+[1] 0.6207838
+
